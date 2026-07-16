@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>資料請求</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+  <link rel="stylesheet" type="text/css"
+    href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css">
+  <link rel="stylesheet" href="css/style.css">  
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+
+      <h1>
+        <a href="index.html"><img src="images/logo.png" class="logo"></a>
+      </h1>
+
+      <!-- ハンバーガー -->
+      <button class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- メニュー -->
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html#highlights">当施設の特徴</a></li>
+          <li><a href="index.html#support">サポート体制</a></li>
+          <li><a href="index.html#introduction">施設紹介</a></li>
+          <li><a href="index.html#price">料金</a></li>
+          <li><a href="index.html#residence">ご入居までの流れ</a></li>
+          <div class="nav-bottom">
+            <li>お客様相談窓口 AM9:00~PM:17:00 <br>(土日祝可)</li>
+            <li>☎ 0120-xxx-xxx</li>
+            <li><a href="information.html" class="booklet">資料請求</a></li>
+            <li><a href="visit.html" class="visit">見学予約</a></li>
+          </div>
+        </ul>
+
+        <div class="header-info">
+          <p>お客様相談窓口 AM9:00~PM:17:00(土日祝可)</p>
+          <div class="info-detail">
+            <p>☎ 0120-xxx-xxx</p>
+            <a href="information.html" class="booklet">資料請求</a>
+            <a href="visit.html" class="visit">見学予約</a>
+          </div>
+        </div>
+      </nav>
+
+    </div>
+    <div class="mainvisual">
+      <img src="images/mainvisual_04.png" class="kv">
+        <div class="text">
+          <h2>資料請求</h2>
+        </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-form">
+      <div class="contact-text">
+        下記の入力フォームにご記入の上、送信してください。
+      </div>
+
+      <form action="#" method="post">
+        <table class="contact-info-table">
+
+          <tr>
+            <th>お名前</th>
+            <td><input type="text"></td>
+          </tr>
+
+          <tr>
+            <th>ふりがな</th>
+            <td><input type="text"></td>
+          </tr>
+
+          <tr>
+            <th>ご住所</th>
+
+            <td>
+
+              <p class="postal-note">
+                郵便番号を半角でご入力ください
+              </p>
+
+              <input type="text" class="postal-input">
+
+              <input type="text" class="address-input">
+
+              <input type="text" class="address-input">
+
+            </td>
+          </tr>
+
+          <tr>
+            <th>お電話番号</th>
+            <td><input type="tel"></td>
+          </tr>
+
+          <tr>
+            <th>メールアドレス</th>
+            <td><input type="email"></td>
+          </tr>
+
+          <tr>
+            <th>お問い合わせ内容</th>
+            <td>
+              <textarea></textarea>
+            </td>
+          </tr>
+
+        </table>
+
+        <div class="contact-check">
+          <label>
+            <input type="checkbox">
+            個人情報の取り扱いに同意する
+          </label>
+        </div>
+
+        <div class="contact-btn">
+          <input type="submit" value="送信する">
+        </div>
+
+      </form>
+
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer_wrapper">
+      <h5>有料老人ホーム  白樺テラス</h5>
+      &copy; 2026 SHIRAKABATERASU
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
