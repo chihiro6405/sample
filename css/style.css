@@ -688,6 +688,12 @@ h5{
   margin-inline: 40px;
 }
 
+.room-detail{
+  display: flex;
+  width: 90%;
+  margin: 0 auto;
+}
+
 .detail-left{
   width: 55%;
 }
@@ -722,7 +728,7 @@ h5{
 
 .detail-right{
   width: 45%;
-  padding: 20px 30px;
+  padding: 23px 30px;
   background-color: #FAF9E6;
 }
 
@@ -742,6 +748,10 @@ h5{
 
 .meeting h2{
   text-align: center;
+}
+
+.meeting-detail{
+  display: flex;
 }
 
 .meeting-left, .meeting-right{
