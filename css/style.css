@@ -806,6 +806,7 @@ h5{
   width:25%;
   background-color: #fafafa;
   font-weight:normal;
+  letter-spacing: 5px;
 }
 
 .contact-info-table td{
@@ -913,7 +914,7 @@ h5{
   width: 25%;
   background: #fafafa;
   font-weight: normal;
-  line-height: 1.6;
+  letter-spacing: 5px;
 }
 
 .contact-table td{
