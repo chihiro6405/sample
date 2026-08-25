@@ -806,7 +806,6 @@ h5{
   width:25%;
   background-color: #fafafa;
   font-weight:normal;
-  text-align:left;
 }
 
 .contact-info-table td{
@@ -913,7 +912,6 @@ h5{
 .contact-table th {
   width: 25%;
   background: #fafafa;
-  text-align: left;
   font-weight: normal;
   line-height: 1.6;
 }
@@ -1466,6 +1464,7 @@ h5{
 
   .contact-info-table th, .contact-table th {
     writing-mode: vertical-rl;
+    letter-spacing: 5px;
   }
   
   .contact-table td, .contact-table th{
