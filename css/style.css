@@ -1464,11 +1464,15 @@ h5{
     table-layout: fixed;
   }
 
+  .contact-info-table th, .contact-table th {
+    writing-mode: vertical-rl;
+  }
+  
   .contact-table td, .contact-table th{
     word-break: break-word;
   } 
 
-}
+
 
 
 /* アニメーション */
